@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soapenv:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+                  xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/"
+                  xmlns:hvs="http://example.com/hvs">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <hvs:HVSStatusReq>
+         <SourceID>TEST_CLIENT</SourceID>
+         <DestinationID>HVS</DestinationID>
+         <MsgType>NORMAL</MsgType>
+         <MsgId>REPEAT-{{RANDOM}}</MsgId>
+         <Timestamp>2025-10-26T00:00:00Z</Timestamp>
+      </hvs:HVSStatusReq>
+   </soapenv:Body>
+</soapenv:Envelope>
